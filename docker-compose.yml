@@ -9,6 +9,6 @@ services:
       MARIADB_DATABASE: discordmodbot
       MARIADB_ROOT_PASSWORD: test
   redis:
-    image: redis:8.10.4@sha256:eb37f58646a901dc7727cf448cae36daaefaba79de33b5058dab79aa4c04aefb
+    image: redis:8.10.4@sha256:988745c771f889637e32df929fdc7a63afad8e3062ea414ceb43d4e437a140f6
     ports:
       - "6379:6379"
