@@ -101,7 +101,7 @@ tasks {
         }
     }
     withType<Wrapper> {
-        gradleVersion = "9.9.3"
+        gradleVersion = "9.9.4"
     }
     withType<JavaCompile> {
         options.encoding = "UTF-8"
