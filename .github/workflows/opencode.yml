@@ -35,7 +35,7 @@ jobs:
           distribution: liberica
 
       - name: Run opencode
-        uses: anomalyco/opencode/github@bd15a6c20e7fc1af357e209f5627f184e644c40c # v2.6.6
+        uses: anomalyco/opencode/github@adc701182843aa571988547015c31c3117d3b82f # v2.6.7
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           OPENCODE_CONFIG_CONTENT: |
